@@ -519,7 +519,7 @@
         <!-- Header -->
         <div class="header">
             <h1>🏆 Botany Election</h1>
-            <p>বোটানি সাজেশন গ্রুপ বাংলাদেশ - চতুর্থ নির্বাচন</p>
+            <p>বোটানি সাজেশন গ্রুপ বাংলাদেশ - এডমিন নির্বাচন-২০২৬</p>
         </div>
 
         <!-- Content -->
@@ -538,7 +538,7 @@
                 </div>
                 <div class="stat-card">
                     <div class="stat-label">মোট প্রার্থী</div>
-                    <div class="stat-number">40</div>
+                    <div class="stat-number">43</div>
                     <div class="stat-label">জন</div>
                 </div>
                 <div class="stat-card winner" id="winner-card" style="display: none;">
@@ -591,7 +591,7 @@
 
         <!-- Footer -->
         <div class="footer">
-            <p>Botany Suggestion Group Bangladesh - Special Election 2025</p>
+            <p>Botany Suggestion Group Bangladesh - Special Election 2023</p>
             <p>© সর্বস্বত্ব সংরক্ষিত - বোটানি সাজেশন গ্রুপ বাংলাদেশ</p>
         </div>
     </div>
@@ -616,46 +616,49 @@
 
         // প্রার্থীদের লিস্ট
         const candidates = [
-            { id: 1, name: "Aoual Sheikh", marker: "🐕", color: "#e74c3c" },
-            { id: 2, name: "Afrin Sultana", marker: "🦒", color: "#3498db" },
-            { id: 3, name: "Amio Biswas", marker: "🐓", color: "#2ecc71" },
-            { id: 4, name: "Amrita Rani", marker: "🦚", color: "#f39c12" },
-            { id: 5, name: "Ashik Khan", marker: "🐋", color: "#9b59b6" },
-            { id: 6, name: "Fahmida Sultana", marker: "🐬", color: "#1abc9c" },
-            { id: 7, name: "Esrat Jahan Emi", marker: "🪳", color: "#d35400" },
-            { id: 8, name: "Fazle", marker: "🪰", color: "#c0392b" },
-            { id: 9, name: "Sabbir Hosain", marker: "🦟", color: "#16a085" },
-            { id: 10, name: "Mahmuda Akter Sumee", marker: "🕷️", color: "#8e44ad" },
-            { id: 11, name: "Itz Amirul", marker: "🦖", color: "#27ae60" },
-            { id: 12, name: "Kawsar Alam", marker: "🦉", color: "#e67e22" },
-            { id: 13, name: "Kazi Nazmul Hasan", marker: "🐥", color: "#2980b9" },
-            { id: 14, name: "Lamis Shikder", marker: "🪶", color: "#f1c40f" },
-            { id: 15, name: "Md Joni Islam", marker: "🐘", color: "#e91e63" },
-            { id: 16, name: "Md Samiul Alam", marker: "🐙", color: "#00bcd4" },
+{ id: 1, name: "Kazi Nazmul Hasan", marker: "⚽", color: "#e74c3c" },
+            { id: 2, name: "Joni Islam", marker: "🚀", color: "#3498db" },
+            { id: 3, name: "Amio Biswas", marker: "🌳", color: "#2ecc71" },
+            { id: 4, name: "Amrita Rani", marker: "🐼", color: "#f39c12" },
+            { id: 5, name: "Ashik Khan", marker: "🥥", color: "#9b59b6" },
+            { id: 6, name: "Debadrita Ahna", marker: "🍍", color: "#1abc9c" },
+            { id: 7, name: "Esrat Jahan Emi", marker: "🐑", color: "#d35400" },
+            { id: 8, name: "Fazle", marker: "🦋", color: "#c0392b" },
+            { id: 9, name: "Sabbir Hosain", marker: "📝", color: "#16a085" },
+            { id: 10, name: "Jannatul Ferdoush Bristy", marker: "🦢", color: "#8e44ad" },
+            { id: 11, name: "Nusaiba", marker: "❄️", color: "#27ae60" },
+            { id: 12, name: "Kawsar Alam", marker: "🏈", color: "#e67e22" },
+            { id: 13, name: "Fayaz Emam Nabbi", marker: "🌶️", color: "#2980b9" },
+            { id: 14, name: "Munira Mahi", marker: "🍵", color: "#f1c40f" },
+            { id: 15, name: "Tasnia Akter", marker: "🍦", color: "#e91e63" },
+            { id: 16, name: "Md Samiul Alam", marker: "🥭", color: "#00bcd4" },
             { id: 17, name: "Misbah Akter Mithila", marker: "🐱", color: "#795548" },
             { id: 18, name: "Tanvir Hassan", marker: "🦓", color: "#607d8b" },
-            { id: 19, name: "Mohon Talukder", marker: "🦌", color: "#3f51b5" },
-            { id: 20, name: "Moriam Mim", marker: "🦩", color: "#009688" },
-            { id: 21, name: "Nasrin Akter Tarin", marker: "🌵", color: "#ff5722" },
-            { id: 22, name: "Priti Das", marker: "🌹", color: "#673ab7" },
-            { id: 23, name: "Rayhan Hossain Hridoy", marker: "💐", color: "#ff9800" },
-            { id: 24, name: "Riyad Hossain", marker: "🦭", color: "#2196f3" },
-            { id: 25, name: "Sadia Sultana", marker: "🐌", color: "#4caf50" },
-            { id: 26, name: "Saifa Ahmed", marker: "🐝", color: "#ffeb3b" },
+            { id: 19, name: "Mohon Talukder", marker: "☎️", color: "#3f51b5" },
+            { id: 20, name: "Sumaiya Khatun Apu", marker: "🕷️", color: "#009688" },
+            { id: 21, name: "Nasrin Akter Tarin", marker: "🏏", color: "#ff5722" },
+            { id: 22, name: "Afrin Sultana", marker: "📢", color: "#673ab7" },
+            { id: 23, name: "Rayhan Hossain Hridoy", marker: "🍏", color: "#ff9800" },
+            { id: 24, name: "Riyad Hossain", marker: "🚄", color: "#2196f3" },
+            { id: 25, name: "Sadia Sultana", marker: "🪳", color: "#4caf50" },
+            { id: 26, name: "Saifa Ahmed", marker: "🌹", color: "#ffeb3b" },
             { id: 27, name: "Sakil Khan", marker: "🌻", color: "#9c27b0" },
-            { id: 28, name: "Sanjida Khan Koli", marker: "🐜", color: "#00bcd4" },
-            { id: 29, name: "Sakila Simi", marker: "🦋", color: "#ffc107" },
-            { id: 30, name: "Shojeb Rana", marker: "🦅", color: "#8bc34a" },
-            { id: 31, name: "Sujoy Sarker", marker: "🦜", color: "#e91e63" },
+            { id: 28, name: "Sanjida Khan Koli", marker: "🔥", color: "#00bcd4" },
+            { id: 29, name: "Sakila Simi", marker: "🗡️", color: "#ffc107" },
+            { id: 30, name: "Shojeb Rana", marker: "🕰️", color: "#8bc34a" },
+            { id: 31, name: "Sujoy Sarker", marker: "🕯️", color: "#e91e63" },
             { id: 32, name: "Tanjina Akter", marker: "🐴", color: "#3f51b5" },
-            { id: 33, name: "Tasrin Akter Bristy", marker: "🥥", color: "#009688" },
+            { id: 33, name: "Tasrin Akter Bristy", marker: "☕", color: "#009688" },
             { id: 34, name: "Tayba Haider Riya", marker: "🍅", color: "#ff5722" },
-            { id: 35, name: "Md Roman Molla", marker: "🌶️", color: "#795548" },
+            { id: 35, name: "Md Roman Molla", marker: "⛱️", color: "#795548" },
             { id: 36, name: "Md Sujon Shikder", marker: "🌽", color: "#607d8b" },
-            { id: 37, name: "Sadek Mia", marker: "🍉", color: "#f44336" },
-            { id: 38, name: "Md Rana Ahmed", marker: "🍄", color: "#4caf50" },
-            { id: 39, name: "Md Saidul Haque", marker: "🥭", color: "#2196f3" },
-            { id: 40, name: "A M Billah", marker: "🤣", color: "#2196f3" }
+            { id: 37, name: "Sadek Mia", marker: "🐎", color: "#f44336" },
+            { id: 38, name: "Md Rana Ahmed", marker: "🧺", color: "#4caf50" },
+            { id: 39, name: "Md Saidul Haque", marker: "📖", color: "#2196f3" },
+            { id: 40, name: "A M Billah", marker: "🥜", color: "#2196f3" },
+            { id: 41, name: "Md Sabbir Ahmed Tawhid", marker: "🥒", color: "#2196f3" },
+            { id: 42, name: "Md Asraf Hossain", marker: "🎍", color: "#2196f3" },
+            { id: 43, name: "Aoual Sheikh", marker: "🍞", color: "#2196f3" }
         ];
 
         // Firebase settings document reference
@@ -979,4 +982,4 @@
         }, 30000);
     </script>
 </body>
-  </html>
+            </html>
